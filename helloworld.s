@@ -1,0 +1,23 @@
+/*
+  Practicing with assembly code 
+  Author: Youssef Amin
+*/
+
+.global _start
+.intel_syntax noprefix  # no %% needed on reg
+
+_start:
+  #sys_write
+  mov rax, 1
+  mov rdi, 1
+  lea rsi, [hello_world]
+  mov rdx, 13 
+  syscall
+  
+  # sys exit call
+  mov rax, 60
+  mov rdi, 69
+  syscall 
+
+hello_world:
+  .asciz "Hello World!\n"
