@@ -13,6 +13,8 @@ Author: Youssef Amin
     resultMsg:  .asciz "Result: "
     newline:    .asciz "\n"
 
+# Allocate space... 
+# Sort of like initializing a variable?
 .section .bss
     num1:   .skip 8
     num2:   .skip 8
