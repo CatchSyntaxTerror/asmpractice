@@ -1,11 +1,11 @@
-# Assembly Practice
+# ⚙️ Assembly Practice
 
-## Usage
+##  Usage
 
-- use ```as asmfile.s -o objname.o ``` to make an object file
-- use ```gcc -o exname objname.o -nostdlib -static``` to make executable with no additional binaries
-- use ```./exname``` to run file
+- `as asmfile.s -o objname.o` — make an object file  
+- `gcc -o exname objname.o -nostdlib -static` — build an executable with no additional binaries  
+- `./exname` — run the file
 
-## recources
+## Resources
 
-- Syscall Table https://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/
+- [Syscall Table](https://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/)
