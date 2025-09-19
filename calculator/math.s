@@ -1,7 +1,7 @@
 /*
-This program takes in two numbers and adds them
-Author: Youssef Amin
-*/
+ * This program takes in two numbers and adds them
+ * Author: Youssef Amin
+ */
 
 .global _start
 .intel_syntax noprefix
